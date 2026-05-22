@@ -1,0 +1,27 @@
+[
+    {
+        "id": "qa_01",
+        "query": "What is the key mechanism of the Transformer architecture?",
+        "ground_truth": "The key mechanism of the Transformer architecture is self-attention (or scaled dot-product attention), which allows the model to compute representations of its input and output without using sequence-aligned RNNs or convolution. It allows words to attend to other words in the sequence to capture contextual relationships."
+    },
+    {
+        "id": "qa_02",
+        "query": "Explain the difference between dense and sparse retrieval.",
+        "ground_truth": "Dense retrieval uses deep learning models (like sentence transformers) to embed queries and documents into high-dimensional vector spaces and computes semantic similarity (e.g., cosine similarity). Sparse retrieval (like BM25) relies on word frequency and lexical matching, matching exact keywords between the query and documents."
+    },
+    {
+        "id": "qa_03",
+        "query": "What does RAG stand for and what is its goal?",
+        "ground_truth": "RAG stands for Retrieval-Augmented Generation. Its goal is to improve the accuracy and reliability of large language models by retrieving facts from external knowledge bases or documents to ground the LLM's answers, thereby reducing hallucinations."
+    },
+    {
+        "id": "qa_04",
+        "query": "What is overfitting in machine learning?",
+        "ground_truth": "Overfitting occurs when a machine learning model learns the noise and details in the training data too well, to the extent that it negatively impacts the model's performance on new, unseen test data. It is often resolved using regularization, dropout, or acquiring more data."
+    },
+    {
+        "id": "qa_05",
+        "query": "How does gradient descent work?",
+        "ground_truth": "Gradient descent is an optimization algorithm used to minimize a loss function by iteratively moving the model parameters in the direction of steepest descent, which is the negative gradient of the loss function with respect to the parameters, controlled by a learning rate."
+    }
+]

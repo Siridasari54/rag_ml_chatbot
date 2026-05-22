@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+
+# Environment Variables
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Database
+*.db
+*.sqlite3
+
+# Cache & Storage
+cache/
+storage/
+.pytest_cache/
+
+# Logs
+*.log
+
+# Temp Files
+temp_*
+*.tmp
+
+# Uploaded/Test Files
+data/uploads/
+*.pdf
+*.docx
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Model / vector index files
+*.pkl
+*.faiss
+*.index
+
+# NLTK
+nltk_data/
+
+# Misc
+.idea/
